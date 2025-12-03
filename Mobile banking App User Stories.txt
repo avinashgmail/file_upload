@@ -1,0 +1,35 @@
+User Stories
+
+1. User Login & Security
+ - As a customer, i want to login using mobile number + OTP so that i can securely access my account.
+ - As a customer, i want to set and use an MPIN so that i can login quickly.
+ - As a customer, i want to use fingerprint/face ID so that i don't have to enter PIN each time.
+ - As a customer, i want the app to log me out after inactivity so that my information stays secure.
+
+2. Dashboard & Account View 
+ - As a customer, i want to see my account balance so i can know my financial position instantly.
+ - As a customer, i want to view recent transactions so i can track my activity.
+ - As a customer, i want quick actions on the home screen so i can access common tasks easily.
+
+3. Fund Transfers
+ - As a customer, i want to transfer funds withing the bank so i can pay others quickly.
+ - As a customer, i want to transfer using NEFT/RTGS so i can make payments anytime.
+ - As a customer, i want to add/manage beneficiaries so that i can transfer money securely.
+ - As a customer, i want to pay using UPI so that i can send money instantly.
+
+4. Bill Payments
+ - As a customer, i want to pay utility bills so i can manage all my payments from one place.
+ - As a customer, i want to billers so i don't have to enter details every time.
+ - As a customer, i want to view my bill payment history so i can track expenses.
+
+5. Card Management
+ - As a customer, i want to block or unblock my debit card so i can prevent misuse.
+ - As a customer, i want to change my card PIN so i can maintain security.
+
+6. Alerts & Notifications
+ - As a customer, i want to receive notifications for transactions so i can confirm activity.
+ - As a customer, i want bill reminders so i don't miss payments.
+
+7. Customer Support
+ - As a customer, i want to contact support via chat so i can resolve issues instantly.
+ - As a customer, i want to request a call-back so i don't have to wait on calls.

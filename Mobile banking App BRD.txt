@@ -1,0 +1,44 @@
+Business Requirements Document (BRD)
+Project: Retail Mobile banking App
+
+Project Overview
+
+   A leading bank aims to launch a secure, user-friendly mobile banking app for retail customers. The app will provide digital access to banking services such as account management, fund transfers, bill payments, and customer support. This initiative supports the bank's strategy to enhance customer experience and reduce dependence on physical branches.
+
+2. Objectives
+  - Provide customers with 24/7 access to banking services.
+  - Increase customer satisfaction and digital adoption.
+  - Ensure high security, compliance, and regulatory standards.
+
+3. Scope
+In-Scope
+  - Customer onboarding & login (Mobile OTP, MPIN, Biometrics).
+  - Dashboard with account summary.
+  - Fund transfers limit per day = 1,00,000 rs
+  - Bill payment refunds credited within 3 working days.
+  - Notifications & alerts.
+  - Customer support (Chat, call-back, request, FAQs)
+Out-Scope
+  - Corporate banking features.
+  - Loan origination (can be added in future)
+  - Wealth management module.
+  - Web version of the app.
+
+4. Key Functional requirements
+  - The system must allow login using mobile number + OTP.
+  - The app must support biometric login (fingerprint/face ID).
+  - Provide quick actions (Transfer money, Pay bills).
+  - Support NEFT, RTGS, UPI Payments.
+  - Users must be able to pay utility bills and recharge mobile/DTH.
+  - All data transmitted must be encrypted end-to-end.
+  - Simple UI, intuitive navigation.
+
+5. Assumptions & Constraints
+  - Bank will provide APIs for accounts, payments, and card services.
+  - All third-party integrations (billers, UPI) will be available.
+  - Customer already have a bank account and registered mobile number.
+
+6. Risks
+  - Regulatory changes affecting payments.
+  - Cyber security threats.
+  - App store approval delays.
